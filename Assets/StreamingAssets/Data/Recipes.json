@@ -1,0 +1,1086 @@
+{
+  "items": [
+    {
+      "id": "Axe",
+      "section": 0,
+      "english": "Axe",
+      "russian": "Топор",
+      "descriptionEn": "Chop trees",
+      "descriptionRu": "Рубит деревья",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Rock",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Pickaxe",
+      "section": 0,
+      "english": "Pickaxe",
+      "russian": "Кирка",
+      "descriptionEn": "Mine rocks",
+      "descriptionRu": "Разбивает камни",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Rock",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Hammer",
+      "section": 0,
+      "english": "Hammer",
+      "russian": "Молоток",
+      "descriptionEn": "Dismantle buildings",
+      "descriptionRu": "Разбирает постройки",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Rock",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Shovel",
+      "section": 0,
+      "english": "Shovel",
+      "russian": "Лопата",
+      "descriptionEn": "Dig for ore",
+      "descriptionRu": "Копает руду",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Rock",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Torch",
+      "section": 0,
+      "english": "Torch",
+      "russian": "Факел",
+      "descriptionEn": "Light the night",
+      "descriptionRu": "Освещает путь",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Grass",
+          "count": 2,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "WateringCan",
+      "section": 0,
+      "english": "Watering Can",
+      "russian": "Лейка",
+      "descriptionEn": "Water plants",
+      "descriptionRu": "Полив растений",
+      "ingredients": [
+        {
+          "item": "Rock",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Metal",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Rod",
+      "section": 0,
+      "english": "Rod",
+      "russian": "Удочка",
+      "descriptionEn": "Catch fish in a pond",
+      "descriptionRu": "Ловит рыбу в пруду",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Grass",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Jug",
+      "section": 0,
+      "english": "Jug",
+      "russian": "Кувшин",
+      "descriptionEn": "Store drinking water",
+      "descriptionRu": "Запас воды",
+      "ingredients": [
+        {
+          "item": "Rock",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Compass",
+      "section": 0,
+      "english": "Compass",
+      "russian": "Компас",
+      "descriptionEn": "Find north",
+      "descriptionRu": "Указывает на север",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Metal",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Gold",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Rope",
+      "section": 0,
+      "english": "Rope",
+      "russian": "Верёвка",
+      "descriptionEn": "Binding for tools and shelters",
+      "descriptionRu": "Для инструментов и укрытий",
+      "ingredients": [
+        {
+          "item": "Grass",
+          "count": 3,
+          "consume": true
+        },
+        {
+          "item": "Axe",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Lure",
+      "section": 0,
+      "english": "Lure",
+      "russian": "Приманка",
+      "descriptionEn": "Attract animals",
+      "descriptionRu": "Привлекает зверей",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Carrot",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Trap",
+      "section": 0,
+      "english": "Trap",
+      "russian": "Капкан",
+      "descriptionEn": "Catch small animals",
+      "descriptionRu": "Ловит мелких зверей",
+      "ingredients": [
+        {
+          "item": "Metal",
+          "count": 2,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Club",
+      "section": 1,
+      "english": "Club",
+      "russian": "Дубина",
+      "descriptionEn": "12 damage • 2 m",
+      "descriptionRu": "12 урона • 2 м",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 2,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Spear",
+      "section": 1,
+      "english": "Spear",
+      "russian": "Копьё",
+      "descriptionEn": "18 damage • hold to throw",
+      "descriptionRu": "18 урона • удерживайте для броска",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Rock",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Bow",
+      "section": 1,
+      "english": "Bow",
+      "russian": "Лук",
+      "descriptionEn": "15 damage • needs arrows",
+      "descriptionRu": "15 урона • нужны стрелы",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Rope",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Sling",
+      "section": 1,
+      "english": "Sling",
+      "russian": "Рогатка",
+      "descriptionEn": "Fire stones",
+      "descriptionRu": "Стреляет камнями",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Rope",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Arrow",
+      "section": 1,
+      "english": "Arrow",
+      "russian": "Стрела",
+      "descriptionEn": "Five arrows for a bow",
+      "descriptionRu": "Пять стрел для лука",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 3,
+          "consume": true
+        }
+      ],
+      "output": 5
+    },
+    {
+      "id": "BeefTaco",
+      "section": 2,
+      "english": "Beef Taco",
+      "russian": "Тако",
+      "descriptionEn": "Crunchy and salty",
+      "descriptionRu": "Хрустящая лепёшка с мясом",
+      "ingredients": [
+        {
+          "item": "Corn",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Meat",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Fire",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Bread",
+      "section": 2,
+      "english": "Bread",
+      "russian": "Хлеб",
+      "descriptionEn": "Freshly baked loaf",
+      "descriptionRu": "Свежая выпечка",
+      "ingredients": [
+        {
+          "item": "Wheat",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Water",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Fire",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "FishAndChips",
+      "section": 2,
+      "english": "Fish And Chips",
+      "russian": "Рыба с картошкой",
+      "descriptionEn": "Hot fish and chips",
+      "descriptionRu": "Горячая рыба с картофелем",
+      "ingredients": [
+        {
+          "item": "Fish",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Potato",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Fire",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Nachos",
+      "section": 2,
+      "english": "Nachos",
+      "russian": "Начос",
+      "descriptionEn": "Crunchy corn chips",
+      "descriptionRu": "Кукурузные чипсы с томатом",
+      "ingredients": [
+        {
+          "item": "Corn",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Tomato",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Pokebowl",
+      "section": 2,
+      "english": "Pokebowl",
+      "russian": "Поке",
+      "descriptionEn": "Fresh fish and rice",
+      "descriptionRu": "Свежая рыба с рисом",
+      "ingredients": [
+        {
+          "item": "Fish",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Rice",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Carrot",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Coconut",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Popcorn",
+      "section": 2,
+      "english": "Popcorn",
+      "russian": "Попкорн",
+      "descriptionEn": "Popped corn",
+      "descriptionRu": "Воздушная кукуруза",
+      "ingredients": [
+        {
+          "item": "Corn",
+          "count": 2,
+          "consume": true
+        },
+        {
+          "item": "Fire",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Skewer",
+      "section": 2,
+      "english": "Skewer",
+      "russian": "Шашлык",
+      "descriptionEn": "Meat and vegetables",
+      "descriptionRu": "Мясо с овощами",
+      "ingredients": [
+        {
+          "item": "Meat",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Carrot",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Fire",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Soup",
+      "section": 2,
+      "english": "Soup",
+      "russian": "Суп",
+      "descriptionEn": "Hot vegetable soup",
+      "descriptionRu": "Горячий овощной суп",
+      "ingredients": [
+        {
+          "item": "Water",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Carrot",
+          "count": 2,
+          "consume": true
+        },
+        {
+          "item": "Fire",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "HealingMixture",
+      "section": 2,
+      "english": "Healing Mixture",
+      "russian": "Настой",
+      "descriptionEn": "Restore health",
+      "descriptionRu": "Лечит раны",
+      "ingredients": [
+        {
+          "item": "Herbs",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Water",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Shelter",
+      "section": 3,
+      "english": "Shelter",
+      "russian": "Навес",
+      "descriptionEn": "Rest by the shelter",
+      "descriptionRu": "Место для отдыха",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 5,
+          "consume": true
+        },
+        {
+          "item": "Rope",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Hut",
+      "section": 3,
+      "english": "Hut",
+      "russian": "Шалаш",
+      "descriptionEn": "A place to sleep",
+      "descriptionRu": "Место для сна",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 7,
+          "consume": true
+        },
+        {
+          "item": "Grass",
+          "count": 5,
+          "consume": true
+        },
+        {
+          "item": "Shelter",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Cabin",
+      "section": 3,
+      "english": "Cabin",
+      "russian": "Хижина",
+      "descriptionEn": "A timber home",
+      "descriptionRu": "Дом из дерева",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 8,
+          "consume": true
+        },
+        {
+          "item": "WoodDeck",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "WoodDeck",
+      "section": 3,
+      "english": "Wood Deck",
+      "russian": "Настил",
+      "descriptionEn": "A wooden platform",
+      "descriptionRu": "Деревянная платформа",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 4,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Tower",
+      "section": 3,
+      "english": "Tower",
+      "russian": "Башня",
+      "descriptionEn": "Watch the forest",
+      "descriptionRu": "Обзор леса",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 3,
+          "consume": true
+        },
+        {
+          "item": "Metal",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "AlchemyStation",
+      "section": 3,
+      "english": "Alchemy Station",
+      "russian": "Алхимия",
+      "descriptionEn": "Alchemy bench",
+      "descriptionRu": "Стол алхимика",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 3,
+          "consume": true
+        },
+        {
+          "item": "Gold",
+          "count": 2,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Workshop",
+      "section": 3,
+      "english": "Workshop",
+      "russian": "Мастерская",
+      "descriptionEn": "Work bench",
+      "descriptionRu": "Верстак",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 3,
+          "consume": true
+        },
+        {
+          "item": "Metal",
+          "count": 2,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Furnace",
+      "section": 3,
+      "english": "Furnace",
+      "russian": "Печь",
+      "descriptionEn": "A stone hearth",
+      "descriptionRu": "Каменный очаг",
+      "ingredients": [
+        {
+          "item": "Rock",
+          "count": 3,
+          "consume": true
+        },
+        {
+          "item": "Metal",
+          "count": 2,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "WoodWall",
+      "section": 3,
+      "english": "Wood Wall",
+      "russian": "Частокол",
+      "descriptionEn": "Defensive fence",
+      "descriptionRu": "Защитная ограда",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 2,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "StoneWall",
+      "section": 3,
+      "english": "Stone Wall",
+      "russian": "Каменная стена",
+      "descriptionEn": "Stone barrier",
+      "descriptionRu": "Каменная преграда",
+      "ingredients": [
+        {
+          "item": "Rock",
+          "count": 2,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Wall",
+      "section": 3,
+      "english": "Wall",
+      "russian": "Стена",
+      "descriptionEn": "Build your home",
+      "descriptionRu": "Основа дома",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 2,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Roof",
+      "section": 3,
+      "english": "Roof",
+      "russian": "Крыша",
+      "descriptionEn": "Cover your home",
+      "descriptionRu": "Кровля дома",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 2,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Stairs",
+      "section": 3,
+      "english": "Stairs",
+      "russian": "Ступени",
+      "descriptionEn": "Wooden steps",
+      "descriptionRu": "Деревянная лестница",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 3,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Firepit",
+      "section": 4,
+      "english": "Firepit",
+      "russian": "Костёр",
+      "descriptionEn": "Stay warm and cook food",
+      "descriptionRu": "Обогрев и готовка",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 3,
+          "consume": true
+        },
+        {
+          "item": "Rock",
+          "count": 2,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Candle",
+      "section": 4,
+      "english": "Candle",
+      "russian": "Свеча",
+      "descriptionEn": "Light the camp",
+      "descriptionRu": "Освещает лагерь",
+      "ingredients": [
+        {
+          "item": "Grass",
+          "count": 2,
+          "consume": true
+        },
+        {
+          "item": "Fire",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "WoodChest",
+      "section": 4,
+      "english": "Wood Chest",
+      "russian": "Сундук",
+      "descriptionEn": "Store belongings",
+      "descriptionRu": "Хранение вещей",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 4,
+          "consume": true
+        },
+        {
+          "item": "Rock",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "StoneChest",
+      "section": 4,
+      "english": "Stone Chest",
+      "russian": "Каменный сундук",
+      "descriptionEn": "Reinforced storage",
+      "descriptionRu": "Прочное хранилище",
+      "ingredients": [
+        {
+          "item": "Rock",
+          "count": 4,
+          "consume": true
+        },
+        {
+          "item": "Metal",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "WoodChest",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Statue",
+      "section": 4,
+      "english": "Statue",
+      "russian": "Статуя",
+      "descriptionEn": "Boost morale",
+      "descriptionRu": "Поднимает настроение",
+      "ingredients": [
+        {
+          "item": "Rock",
+          "count": 10,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Flag",
+      "section": 4,
+      "english": "Flag",
+      "russian": "Флаг",
+      "descriptionEn": "Mark your camp",
+      "descriptionRu": "Метка лагеря",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Grass",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Boots",
+      "section": 5,
+      "english": "Boots",
+      "russian": "Сапоги",
+      "descriptionEn": "Walk faster",
+      "descriptionRu": "Ускоряют шаг",
+      "ingredients": [
+        {
+          "item": "Skin",
+          "count": 2,
+          "consume": true
+        },
+        {
+          "item": "Grass",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Hat",
+      "section": 5,
+      "english": "Hat",
+      "russian": "Шляпа",
+      "descriptionEn": "Sun protection",
+      "descriptionRu": "Защита от солнца",
+      "ingredients": [
+        {
+          "item": "Grass",
+          "count": 5,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "WoodArmor",
+      "section": 5,
+      "english": "Wood Armor",
+      "russian": "Доспех",
+      "descriptionEn": "Reduce damage",
+      "descriptionRu": "Снижает урон",
+      "ingredients": [
+        {
+          "item": "Skin",
+          "count": 2,
+          "consume": true
+        },
+        {
+          "item": "Wood",
+          "count": 3,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "Backpack",
+      "section": 5,
+      "english": "Backpack",
+      "russian": "Рюкзак",
+      "descriptionEn": "Six extra slots",
+      "descriptionRu": "Шесть новых ячеек",
+      "ingredients": [
+        {
+          "item": "Rope",
+          "count": 1,
+          "consume": true
+        },
+        {
+          "item": "Skin",
+          "count": 2,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "WoodHelmet",
+      "section": 5,
+      "english": "Wood Helmet",
+      "russian": "Шлем",
+      "descriptionEn": "Head protection",
+      "descriptionRu": "Защита головы",
+      "ingredients": [
+        {
+          "item": "Wood",
+          "count": 3,
+          "consume": true
+        },
+        {
+          "item": "Rock",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "WinterBoots",
+      "section": 5,
+      "english": "Winter Boots",
+      "russian": "Унты",
+      "descriptionEn": "Warm feet",
+      "descriptionRu": "Согревают ноги",
+      "ingredients": [
+        {
+          "item": "Skin",
+          "count": 2,
+          "consume": true
+        },
+        {
+          "item": "Grass",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    },
+    {
+      "id": "WinterHat",
+      "section": 5,
+      "english": "Winter Hat",
+      "russian": "Шапка",
+      "descriptionEn": "Stay warm",
+      "descriptionRu": "Согревает голову",
+      "ingredients": [
+        {
+          "item": "Skin",
+          "count": 2,
+          "consume": true
+        },
+        {
+          "item": "Grass",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "output": 1
+    }
+  ]
+}

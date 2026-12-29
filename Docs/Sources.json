@@ -1,0 +1,1157 @@
+[
+  {
+    "asset": "Assets/Resources/Cards/Axe.png",
+    "source": "Sprites/Icons/QkBLv.png",
+    "sha256": "d697c2071d18096b36d983f22c2566482de238503ebe9b87e202289e6db3d769"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Pickaxe.png",
+    "source": "Sprites/Icons/nMLeL.png",
+    "sha256": "bd8114bdb158a388561da66c2d36fe8623110955406b0c84f0517390bdf8a8c3"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Hammer.png",
+    "source": "Sprites/Icons/wETnU.png",
+    "sha256": "26a5437932628e7ac47f6ddc77d62cb515a4fdb0c28989aa17451d9a2a7eabfb"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Shovel.png",
+    "source": "Sprites/Icons/po2yL.png",
+    "sha256": "94a886a152afa63f491b434cc611ad8d7f6add068cc24a95c435b19da694638d"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Torch.png",
+    "source": "Sprites/Icons/ZNuEo.png",
+    "sha256": "beae7f80c1f3381be5116a8aeddccc04f3bddbc9322e803d567934ee8165b35a"
+  },
+  {
+    "asset": "Assets/Resources/Cards/WateringCan.png",
+    "source": "Sprites/Icons/BWNp0.png",
+    "sha256": "a4827ba3e3e01378eb14f5583062a51b2ccecd713cdbdf118ff9d0e7a8b2121f"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Rod.png",
+    "source": "Sprites/Icons/w6NUt.png",
+    "sha256": "e24b7eb4db012554493ce4149f72565db24cb4fc7f37339ba57354066e239a1a"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Jug.png",
+    "source": "Sprites/Icons/IltuN.png",
+    "sha256": "7fc49b8955a85108373c86d4cb929e9e99385fa2cb194d0102aed306f142372e"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Compass.png",
+    "source": "Sprites/Icons/ZpuOU.png",
+    "sha256": "13857bd7b0bcca407ee08fe166aea143f4910bb166431708e08d16a07cfc0201"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Rope.png",
+    "source": "Sprites/Icons/jtDop.png",
+    "sha256": "25a8c8407d57514b057b467ff92d16c0f5badfce8fb00cfc9ccd9f5a5e2b8ae1"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Lure.png",
+    "source": "Sprites/Icons/kTaXH.png",
+    "sha256": "b2e75ce1b9317eaccaeac3c528ab97b26a4b7bd6208969d0218e75fa15591584"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Trap.png",
+    "source": "Sprites/Icons/givXN.png",
+    "sha256": "8149b9ada511050e912555d84319fa92859066b711abc1579e7e12e26bb27d72"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Club.png",
+    "source": "Sprites/Icons/WTxuf.png",
+    "sha256": "fb4eba540a73184f53039ab04a3815959c493bd53faa9e1a02b186f8e1e964cd"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Spear.png",
+    "source": "Sprites/Icons/moKs0.png",
+    "sha256": "2fc6f04f207a5375cf64fd30351f2984463cebf3bcaacd94ccd62cbc78574210"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Bow.png",
+    "source": "Sprites/Icons/zbLjw.png",
+    "sha256": "9f9487deebb90d7cb790ea9b7bfbd01ceae7e37dd698c8c8d90f5dd02721ab84"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Sling.png",
+    "source": "Sprites/Icons/YY7g1.png",
+    "sha256": "297a1d78504b9461b2afbcc9e71112e92633a05b2465f7d0c67c927fcb163648"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Arrow.png",
+    "source": "Sprites/Icons/JH8Jm.png",
+    "sha256": "ed1f35a054256d924ee251b5f0328dc4a4fdf59322ae6726f23cd56cafe541af"
+  },
+  {
+    "asset": "Assets/Resources/Cards/BeefTaco.png",
+    "source": "Sprites/Icons/aomsQ.png",
+    "sha256": "11e3d1eb0a6261a63761062984dac82863131b003ced7382d808b2d8ce656bbc"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Bread.png",
+    "source": "Sprites/Icons/cHWYZ.png",
+    "sha256": "5ee5f8ee5ed1e89683b7080f86338e466e21e59beae88c80f9b7089cf5b47585"
+  },
+  {
+    "asset": "Assets/Resources/Cards/FishAndChips.png",
+    "source": "Sprites/Icons/rgB6o.png",
+    "sha256": "261103867a650a3eb35f027457ae2479221bc7af3455ba9844f343f8da23fde7"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Nachos.png",
+    "source": "Sprites/Icons/g7TSv.png",
+    "sha256": "f63abfb4d8f1cfbf7526e4ee18a1dfc601f67abf4649cd2442e4e170b19134e4"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Pokebowl.png",
+    "source": "Sprites/Icons/ZTABc.png",
+    "sha256": "4245bf62c281c7d4a113f9bfd33a0086f9dfb8b179a337d9db11c5ee2f463db7"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Popcorn.png",
+    "source": "Sprites/Icons/KqFEG.png",
+    "sha256": "2c633357c48d8ee211a2f0d77adc52728a5007bb86f263c37e7dec8d739f99a9"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Skewer.png",
+    "source": "Sprites/Icons/5Bpgw.png",
+    "sha256": "499929c3589f5bcf0732bc905997896b5008c2a9ff6c6f4014033af88dec8f9c"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Soup.png",
+    "source": "Sprites/Icons/RxieJ.png",
+    "sha256": "3dd4f5bdd6ccce717a0c24a22fbc8eadaf657b7ef76a049ef6e79ca318f24f56"
+  },
+  {
+    "asset": "Assets/Resources/Cards/HealingMixture.png",
+    "source": "Sprites/Icons/2IJqP.png",
+    "sha256": "bcdc76864c7f8cfbb3dd270d4a251a4c33b696f3d4e7389f82c8b69ae9dce7de"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Shelter.png",
+    "source": "Sprites/Icons/OYLt3.png",
+    "sha256": "cc288bfb1361132ab21627cb2c9b00cdbbb56241997179848c595e0aebf59b02"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Hut.png",
+    "source": "Sprites/Icons/OAJmn.png",
+    "sha256": "910070309d59a6a28b4e7a228343dee82fe2310ec9ce96b65d281b10f15ceace"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Cabin.png",
+    "source": "Sprites/Icons/US5A6.png",
+    "sha256": "48d066d7bdc022de377dbc4e3d858e5dfa930373252e5d1372cf30d114cbea48"
+  },
+  {
+    "asset": "Assets/Resources/Cards/WoodDeck.png",
+    "source": "Sprites/Icons/cha2S.png",
+    "sha256": "f7bd749a7889f1a95180ecb07fb80816e96849e62851e2c7b37df47296a3cfd2"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Tower.png",
+    "source": "Sprites/Icons/92xYR.png",
+    "sha256": "1d4c49822ddbb242d1622298bbf75c70bda35a5433d3a06cd45f1dbc671fc9fb"
+  },
+  {
+    "asset": "Assets/Resources/Cards/AlchemyStation.png",
+    "source": "Sprites/Icons/bpSMw.png",
+    "sha256": "67ccca8480af46b1bce8c79db5773268943c022a628d434c9cb98ef54729695f"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Workshop.png",
+    "source": "Sprites/Icons/ITkQD.png",
+    "sha256": "9c8479305d3a1c5edcb458b33648489f81393312de58b18eeb1130aa5e26a56f"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Furnace.png",
+    "source": "Sprites/Icons/pU2EJ.png",
+    "sha256": "73fd327f8362f87301fb35fcda16bf70eae9a84fca1955e85c79437a69cd7fd5"
+  },
+  {
+    "asset": "Assets/Resources/Cards/WoodWall.png",
+    "source": "Sprites/Icons/Q7NPL.png",
+    "sha256": "34d58bb1cfc7a1f5f75faddea31f954a51308426bec7a8e64ee4daa711055e03"
+  },
+  {
+    "asset": "Assets/Resources/Cards/StoneWall.png",
+    "source": "Sprites/Icons/owCyI.png",
+    "sha256": "fc5cacebe6b98f24f400aabf73ce56c518187d6509708b96edf2c6d613b35a01"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Wall.png",
+    "source": "Sprites/Icons/Ceptp.png",
+    "sha256": "08eb05bf92fd02c1c3623940ac9d7f83ef0a08e007811f55af47b76b8761a9d9"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Roof.png",
+    "source": "Sprites/Icons/JPRQb.png",
+    "sha256": "b333a1412d289b5ebc84f09cae707b23fbc9733a7e78e102bafb9edde2bc9c12"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Stairs.png",
+    "source": "Sprites/Icons/uNmQL.png",
+    "sha256": "9db7e79c745de246db2b2a615d6db1b1b89b090b705fcf049289087bcb54afff"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Firepit.png",
+    "source": "Sprites/Icons/CjJOB.png",
+    "sha256": "e9a3a59b118ff471619d595a8bc3969a6a5c0672998d591b18be41174501257a"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Candle.png",
+    "source": "Sprites/Icons/BZxv1.png",
+    "sha256": "2b06c9ca6544d30bd4fae32099d2f92b4b318abbacc34cd861f288827a8da723"
+  },
+  {
+    "asset": "Assets/Resources/Cards/WoodChest.png",
+    "source": "Sprites/Icons/Wfeu1.png",
+    "sha256": "3535172807b486c9e0b78015ae38e6bba94dda473757aeb422cf7e810285516a"
+  },
+  {
+    "asset": "Assets/Resources/Cards/StoneChest.png",
+    "source": "Sprites/Icons/uZVqt.png",
+    "sha256": "f1811273d0cebae938fcd1a42664dc7a2122baebc6a3fcbab67d76c5c41465c4"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Statue.png",
+    "source": "Sprites/Icons/kguqW.png",
+    "sha256": "cfa877d5df6fa2c1ca078c3ba7fe1c214b322d7586486758208392d3cd6f20d6"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Flag.png",
+    "source": "Sprites/Icons/xlXj1.png",
+    "sha256": "60b48fd3482f8bf0b077fb7401dcb0a274f8c01c6a1780afc75d698f9eb8a88b"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Boots.png",
+    "source": "Sprites/Icons/qdEd6.png",
+    "sha256": "a39a9d048e742568c5a610a2837630b0385930f5713b9c9fd17bb13920c88e58"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Hat.png",
+    "source": "Sprites/Icons/1vRYo.png",
+    "sha256": "9ad9a8bc8f600c048019c27dfb74d1183e441a85b3c88a919074d63899013db5"
+  },
+  {
+    "asset": "Assets/Resources/Cards/WoodArmor.png",
+    "source": "Sprites/Icons/GPDxa.png",
+    "sha256": "cb4498af22fe5d054e74b5eaa2fa133c7d53042ad39130cf6002fedcd7d8cedb"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Backpack.png",
+    "source": "Sprites/Icons/mHXfr.png",
+    "sha256": "ef35e656a8e7c3fdca37bbc10059b05fe11418ff7fc47d69bb1fb9e9d4bd14aa"
+  },
+  {
+    "asset": "Assets/Resources/Cards/WoodHelmet.png",
+    "source": "Sprites/Icons/tt0g2.png",
+    "sha256": "f172001cc0988943e04d49f3e4d16dab3ac5908b0bd0eb250d03e20161fa7830"
+  },
+  {
+    "asset": "Assets/Resources/Cards/WinterBoots.png",
+    "source": "Sprites/Icons/O4E7f.png",
+    "sha256": "2e4ebd4bbd815fd968e7804ac64b455c2c0bf818d3f562de6c3272c4289a96b1"
+  },
+  {
+    "asset": "Assets/Resources/Cards/WinterHat.png",
+    "source": "Sprites/Icons/SDKfF.png",
+    "sha256": "0c7f256ebf15b021ddd11fa6dd55a09cf521bf42f2db10b000d35481f0980e15"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Wood.png",
+    "source": "Sprites/Icons/5K2fQ.png",
+    "sha256": "f447050429c208f1cfe56eab42940082c3ac7bcde2f9691946d10f96ba8794dd"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Rock.png",
+    "source": "Sprites/Icons/wqkvn.png",
+    "sha256": "6edc7f96f9ca40e508a9878f410aec0cdabd52fea9529b460630ef1693a42373"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Grass.png",
+    "source": "Sprites/Icons/mrGbu.png",
+    "sha256": "01fa9ec664f391a807e6843a99f24777e5cc8d9b32b1776067df8494b7cd5c64"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Metal.png",
+    "source": "Sprites/Icons/SODQF.png",
+    "sha256": "b96cf6fbd4871d4433122828160cbda95197336561b581809522deedb61ea066"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Gold.png",
+    "source": "Sprites/Icons/0Nafj.png",
+    "sha256": "798edab8d1e48eacde90ce66e262746d82e91df304ee98d0f6f441fd7f33fce1"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Skin.png",
+    "source": "Sprites/Icons/NSvRE.png",
+    "sha256": "d187a6ce00654389cba1534323be4a9343ff00e291dfa38ce9134be4a31e9b16"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Meat.png",
+    "source": "Sprites/Icons/a9R8C.png",
+    "sha256": "f4a03deef6d0e2e613f6e3ddfc5dfe18b5161a823c7d70ee558c771e4edb86a5"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Carrot.png",
+    "source": "Sprites/Icons/H9drG.png",
+    "sha256": "89f6950524b29362d51fefd9269ad8506c522d18b28608bc38b75f71148a8cb6"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Water.png",
+    "source": "Sprites/Icons/Pdat1.png",
+    "sha256": "fd693ae9ff3242c293262ed61f6b0f97c0bbd969d0a2e129cae17b1ca03a424c"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Fish.png",
+    "source": "Sprites/Icons/mtDA8.png",
+    "sha256": "5a9ccdbc36a795e155cb49ab367aa49037e20099e0b6a38c0921b5552136ba9d"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Corn.png",
+    "source": "Sprites/Icons/lmK3n.png",
+    "sha256": "8ee0a5e290ad23bf4f0d772e193f2e5474aa1cf3237b4c31fb62a0a4222cf915"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Wheat.png",
+    "source": "Sprites/Icons/C5wMS.png",
+    "sha256": "bba1d92736f1ff7fc1982c9922bb835f2bb47891be6a627fdfb741575b5c19d2"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Herbs.png",
+    "source": "Sprites/Icons/DOTNE.png",
+    "sha256": "dcc20232c603f2d64631dfacc90794a9495aff2cdf4393e79e46ca32b3e4ec87"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Rice.png",
+    "source": "Sprites/Icons/hRcMC.png",
+    "sha256": "87c3d38b6f598830fb80ffda050b4e98e7e03accccc65fd66c21995eceef073c"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Coconut.png",
+    "source": "Sprites/Icons/js6P7.png",
+    "sha256": "649fb57bf7eb530789dc540182d0f1c7dea46e142e20c9935861e8db730ec1fb"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Potato.png",
+    "source": "Sprites/Icons/3hBCs.png",
+    "sha256": "e137f76ff5bbc9cf50e2f2cba535b27fb530ee21023a0862891f129ee8cee305"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Tomato.png",
+    "source": "Sprites/Icons/EWMJA.png",
+    "sha256": "e4d5d0260259c2fcd698e1f87450378ea93a50f2f54e206559e9aedab531e29e"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Honey.png",
+    "source": "Sprites/Icons/XFQJP.png",
+    "sha256": "9e7fed38294b40b4ee20facc7f61860fc47ee48f173741c444db0308c2002937"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Wings.png",
+    "source": "Sprites/Icons/3oOI0.png",
+    "sha256": "7a47e0075999ddeb5415ebc0b1798507627d8734cb4d77d32107642a50624bcd"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Claw.png",
+    "source": "Sprites/Icons/BNA0P.png",
+    "sha256": "6029d5ab4af424b7e7f394354348ed95abee3f08c8d720201e88dd6e1604bbc1"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Horn.png",
+    "source": "Sprites/Icons/BNA0P.png",
+    "sha256": "6029d5ab4af424b7e7f394354348ed95abee3f08c8d720201e88dd6e1604bbc1"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Antler.png",
+    "source": "Sprites/Icons/vhK6c.png",
+    "sha256": "de4c3605f287c635f4201f934e041540c7805f95d6be7768a47fb03625e40087"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Teeth.png",
+    "source": "Sprites/Icons/BNA0P.png",
+    "sha256": "6029d5ab4af424b7e7f394354348ed95abee3f08c8d720201e88dd6e1604bbc1"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Tusk.png",
+    "source": "Sprites/Icons/BNA0P.png",
+    "sha256": "6029d5ab4af424b7e7f394354348ed95abee3f08c8d720201e88dd6e1604bbc1"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Mane.png",
+    "source": "Sprites/Icons/NSvRE.png",
+    "sha256": "d187a6ce00654389cba1534323be4a9343ff00e291dfa38ce9134be4a31e9b16"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Fat.png",
+    "source": "Sprites/Icons/PLzzn.png",
+    "sha256": "0c55c4824d616add8b649c15a49f448f46623096e1963f8d7da3441f0f3d9b9a"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Wax.png",
+    "source": "Sprites/Icons/BZxv1.png",
+    "sha256": "2b06c9ca6544d30bd4fae32099d2f92b4b318abbacc34cd861f288827a8da723"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Scales.png",
+    "source": "Sprites/Icons/tXpa8.png",
+    "sha256": "bfa2f552c49237716f88c5e8c1fec594a33a57f3952763e53ad2f64cfece6971"
+  },
+  {
+    "asset": "Assets/Resources/Cards/AudioOn.png",
+    "source": "Sprites/IconsWhite/07p37.png",
+    "sha256": "1c5af6626c7c53844443d6b2b81f677e94d39283b39f3690936dd50c0fe07c93"
+  },
+  {
+    "asset": "Assets/Resources/Cards/AudioOff.png",
+    "source": "Sprites/IconsWhite/7rYJu.png",
+    "sha256": "7f98cf37119254750626ac799442b760563defffbe41da3ad2cd1dfb2ea32a19"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Tools.png",
+    "source": "Sprites/IconsWhite/2LTuX.png",
+    "sha256": "36b7516636a539c5b9f86f51167ed0c41be9966db389175702d221aebedafb7f"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Weapons.png",
+    "source": "Sprites/IconsWhite/5RqZ9.png",
+    "sha256": "6429aac46b3763f82521e385b05e1b323af369847640443fc665649329882915"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Food.png",
+    "source": "Sprites/IconsWhite/A3PW7.png",
+    "sha256": "27cbe585794fe75848f623901754f801f0e536923f150b3ace11fc89e1990863"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Constructions.png",
+    "source": "Sprites/IconsWhite/iLBiH.png",
+    "sha256": "dad8dda910dd6682ba8e4aa25fff2b5fd195b9f1a0e509f707aaab07be33dcee"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Props.png",
+    "source": "Sprites/IconsWhite/tTHL3.png",
+    "sha256": "88b19fb165f347aac36ea3bf1899f4e646e9db67fbda61a3f06826596568cda8"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Wearables.png",
+    "source": "Sprites/IconsWhite/yMZf7.png",
+    "sha256": "f2930f64570e345cb386da02d067ae2f20da94eb1c615bfde9286473a548df2d"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Fire.png",
+    "source": "Sprites/IconsWhite/FziXy.png",
+    "sha256": "b3852cc46c4f7659e2c9defd82765f311a943e2f7944d62087dd9b4e7888c73a"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Anvil.png",
+    "source": "Sprites/IconsWhite/QdTge.png",
+    "sha256": "060478a4ca1394e232b9491801b0a6880b279919d4bcb6e872b461fa267fbd7f"
+  },
+  {
+    "asset": "Assets/Resources/Cards/HandSlot.png",
+    "source": "Sprites/IconsWhite/OnUrt.png",
+    "sha256": "8919c5bc1c4d6af4b2437165da17eeb4b46d8a8bb873ab5a931ec4f53b0e3db9"
+  },
+  {
+    "asset": "Assets/Resources/Cards/HatSlot.png",
+    "source": "Sprites/IconsWhite/Xj7A2.png",
+    "sha256": "feec23d3abcd4710d9d4d499c7afd76ca30780bec533fdd183c4ac69f6a85f1e"
+  },
+  {
+    "asset": "Assets/Resources/Cards/BagSlot.png",
+    "source": "Sprites/IconsWhite/W2YU6.png",
+    "sha256": "87d03cb4b7372da1751ff43e402d8eb3e6c337c99e3d6bb09418b8c14b3c7a63"
+  },
+  {
+    "asset": "Assets/Resources/Cards/FeetSlot.png",
+    "source": "Sprites/IconsWhite/gzvPL.png",
+    "sha256": "82176dd583d7d6f310a8d2dd2c08b7daf7702b67ae4aa7022cf3b301b1327342"
+  },
+  {
+    "asset": "Assets/Resources/Cards/BodySlot.png",
+    "source": "Sprites/IconsWhite/XWFk0.png",
+    "sha256": "876e1ecbe2dd8eee9a19f6092b617ba67212f405f207fbeda7054007f399a714"
+  },
+  {
+    "asset": "Assets/Resources/Cards/BeltSlot.png",
+    "source": "Sprites/IconsWhite/CPwq8.png",
+    "sha256": "726cf524d580b06f390aec93226951380b8dfb7c696c700e0664a4023650d656"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Slot.png",
+    "source": "Sprites/UI/20zPM.png",
+    "sha256": "88bf375f82c088419edf9696c764332e3a3e5b1d41e1c71193b79bddd0f4e78c"
+  },
+  {
+    "asset": "Assets/Resources/Cards/WaterMark.png",
+    "source": "Sprites/UI/2rejJ.png",
+    "sha256": "cacda548e9cd6046ffde344c80c9167e9b8e5a8ec80b52a9223031b808872653"
+  },
+  {
+    "asset": "Assets/Resources/Cards/GoldBadge.png",
+    "source": "Sprites/UI/4Ibvl.png",
+    "sha256": "b98e6e39c0bbea9457bf6c675bb0919f4835a8a0b4779409e45e7d21086ecf63"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Selected.png",
+    "source": "Sprites/UI/4Kmdg.png",
+    "sha256": "edbfe2269f0e2f103b6dd72d11a949d9b8b2d4c3df6e1237e4d38a29545e6db5"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Apple.png",
+    "source": "Sprites/UI/5wXCS.png",
+    "sha256": "41772ca935d1ce3745c68db52e59e44e3e2e8ffb07325baa80c10ff9783333d4"
+  },
+  {
+    "asset": "Assets/Resources/Cards/WaterBadge.png",
+    "source": "Sprites/UI/bDq7K.png",
+    "sha256": "f1aa6888dd2c4679462a272cc63bae2f7608b0cda2f4b94ad78608352244e2d2"
+  },
+  {
+    "asset": "Assets/Resources/Cards/FoodFill.png",
+    "source": "Sprites/UI/cszLU.png",
+    "sha256": "b4999eaf0a2588a9664c4ef14ae3d3f3752e8e297b769750eb4d30eedc5a8d2e"
+  },
+  {
+    "asset": "Assets/Resources/Cards/CraftButton.png",
+    "source": "Sprites/UI/D8YAp.png",
+    "sha256": "8f40cafb9c3c831c990440c039eb90e229ab3d83793485744e7c86162cb7ef46"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Smile.png",
+    "source": "Sprites/UI/iTPX4.png",
+    "sha256": "2ae299048e5ee5c0d9d2933d64f05f370453a3391e99990cd2f4fe567d44d39e"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Track.png",
+    "source": "Sprites/UI/j3MPQ.png",
+    "sha256": "2583a06a5b9ca757d0e78bfb00d1872ed9d173cd1ab7b937f63b1b62b8919725"
+  },
+  {
+    "asset": "Assets/Resources/Cards/MindFill.png",
+    "source": "Sprites/UI/K1QJi.png",
+    "sha256": "0584faa46b9e36a25afa49bc7b63915bde6c5616b3009966eb5c1f63db61651a"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Panel.png",
+    "source": "Sprites/UI/Na8q6.png",
+    "sha256": "b15db9db2940b8be060b8b4cc013c9755bbafbc1d295ce5c689efd8bb88960be"
+  },
+  {
+    "asset": "Assets/Resources/Cards/WaterFill.png",
+    "source": "Sprites/UI/nSGql.png",
+    "sha256": "79c7afc29194bf5b9988c3546ac3a0973ed737a8a0ebabea28253756ea03056f"
+  },
+  {
+    "asset": "Assets/Resources/Cards/LifeFill.png",
+    "source": "Sprites/UI/odP92.png",
+    "sha256": "e6b4054159e13201102fd446274ed5e8a3ed0adbcb04b763a1dbae89fc7fcccc"
+  },
+  {
+    "asset": "Assets/Resources/Cards/FoodBadge.png",
+    "source": "Sprites/UI/s0xlw.png",
+    "sha256": "08c277acf861fae4d64a1449ce74a4da0ab4ec4c61d73144638ce8a206a94078"
+  },
+  {
+    "asset": "Assets/Resources/Cards/LifeBadge.png",
+    "source": "Sprites/UI/T4y06.png",
+    "sha256": "6443d1194a854a8552e860a5298766fec225c05b0a61d09a1a5b523bf8742ba7"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Board.png",
+    "source": "Sprites/UI/VHPaA.png",
+    "sha256": "ed6dc21be166ac5cb10919a65e17eceb384398d793ed7891e7d8ad2895665ea5"
+  },
+  {
+    "asset": "Assets/Resources/Cards/PauseButton.png",
+    "source": "Sprites/UI/vXGhA.png",
+    "sha256": "ede1974e6d2e798203dd1a56fdce4bc0225d14626c13332d3d3efcd17c1e86d9"
+  },
+  {
+    "asset": "Assets/Resources/Cards/BlueButton.png",
+    "source": "Sprites/UI/w556T.png",
+    "sha256": "5b107712ae1e86071ea3a81ff68b27280e91cff855efee9c5dbe8da7753100fb"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Heart.png",
+    "source": "Sprites/UI/yeuc4.png",
+    "sha256": "f6745f8d748339ddfc0f2cb791dc6bc76d81271f9669c93ee3bac8260abeaf92"
+  },
+  {
+    "asset": "Assets/Resources/Cards/Clock.png",
+    "source": "Sprites/UI/yOFRq.png",
+    "sha256": "8a3adc25b730c9599f83cc3fef3104436a6e16d5a8a0d2d6a264aa8bc6fa2df1"
+  },
+  {
+    "asset": "Assets/Resources/Fonts/ExoMedium.otf",
+    "source": "Fonts/OrFEa.otf",
+    "sha256": "d457d576dbaa85e8f2167644db77ab94560cb287f96ece1338fdddf27df38a4c"
+  },
+  {
+    "asset": "Assets/Resources/Fonts/CarterOne.ttf",
+    "source": "Fonts/P4Itc.ttf",
+    "sha256": "de668403756daa50a40f4a9d561cf5bbf7b9bc6908bf59cf2b443407da53375f"
+  },
+  {
+    "asset": "Assets/Resources/Fonts/SquadaOne.ttf",
+    "source": "Fonts/aUYBE.ttf",
+    "sha256": "dbbc06a0735155910c05d5f65878cab3dca009a3c43b7bb837c6385c09c83eec"
+  },
+  {
+    "asset": "Assets/Resources/Audio/Menu.wav",
+    "source": "Audio/SFX/a4rQf.wav",
+    "sha256": "a09767ac2dd58e051969daa04207bf2cb1e3ec25ad0bedcf26af9ea0945a523d"
+  },
+  {
+    "asset": "Assets/Resources/Audio/Build.wav",
+    "source": "Audio/SFX/1WQEO.wav",
+    "sha256": "32664692b442de994c39d273db04a625c44a7ebc1b1b0d3ce192b42ae4c1919c"
+  },
+  {
+    "asset": "Assets/Resources/Audio/Pickup.wav",
+    "source": "Audio/SFX/QI5Pv.wav",
+    "sha256": "23e52c4afd6ca5c80b2d56ff1d77baebd89c674f0b41f13dcc776f9253d222d7"
+  },
+  {
+    "asset": "Assets/Resources/Audio/Defeat.wav",
+    "source": "Audio/SFX/TJcni.wav",
+    "sha256": "df5d15ee8e37afd15f45e39e55bcd0a3bc6e1cd594bdf3fb9ffad8e2690d629e"
+  },
+  {
+    "asset": "Assets/Resources/Audio/Swing.wav",
+    "source": "Audio/SFX/oaalg.wav",
+    "sha256": "b3c7ba319305084191e265b938e23dbdb5da3002488b72da1ae7c742b20afddd"
+  },
+  {
+    "asset": "Assets/Resources/Audio/Harvest.wav",
+    "source": "Audio/SFX/M7upi.wav",
+    "sha256": "db138aa5a910a104781c5d6746823399683f962ae655fac3b4589405f24ab4f2"
+  },
+  {
+    "asset": "Assets/Resources/Audio/Equip.wav",
+    "source": "Audio/SFX/V3N0C.wav",
+    "sha256": "e88bb5977003505f7cef2021303627e2d8226ecf1cbbd486bf842d9137d5e539"
+  },
+  {
+    "asset": "Assets/Resources/Audio/Shoot.wav",
+    "source": "Audio/SFX/XHZJG.wav",
+    "sha256": "7e84d6355e461088d66c290828d34e48b716622b2dcc4f8534cba2b006342fe6"
+  },
+  {
+    "asset": "Assets/Resources/Audio/Craft.wav",
+    "source": "Audio/SFX/L6G9u.wav",
+    "sha256": "a8299137f2ff0cb0344226a927a11ffd9ec7fbdf58374b8bb48dd2c8da556262"
+  },
+  {
+    "asset": "Assets/Resources/Models/Character/Idle.fbx",
+    "source": "Models/Character/Anims/j0Skj.fbx",
+    "sha256": "b038f5f2b36ed88510ea22d81891437618a28f6dc0b922ef7e62bd3b905192aa"
+  },
+  {
+    "asset": "Assets/Resources/Models/Character/Walk.fbx",
+    "source": "Models/Character/Anims/SrvTi.fbx",
+    "sha256": "bdb54a2958e73d58a64d498c474f09faeedb23eb79979d88eb8b66364cd6edb9"
+  },
+  {
+    "asset": "Assets/Resources/Models/Character/Run.fbx",
+    "source": "Models/Character/Anims/MMun5.fbx",
+    "sha256": "fd937b9330866f84044cbb46edab1ce880690be33b14bac8c23a395bd8feacf2"
+  },
+  {
+    "asset": "Assets/Resources/Models/Character/Chop.fbx",
+    "source": "Models/Character/Anims/hIbsL.fbx",
+    "sha256": "98c93ad4c5984e7c38c88b9fc94e563b5356df9acd6a3af692e5216ef8270814"
+  },
+  {
+    "asset": "Assets/Resources/Models/Character/Swing.fbx",
+    "source": "Models/Character/Anims/3hRIa.fbx",
+    "sha256": "0ba884099cbe2f61ff69bd52cbf6e1b616e46fda5b952cae92925125f40126f0"
+  },
+  {
+    "asset": "Assets/Resources/Models/Character/Shoot.fbx",
+    "source": "Models/Character/Anims/dzHpK.fbx",
+    "sha256": "8d8982a0b7c555d14b2bd366538a7d7c65d3e4c223bee4af029c68b9b84d70f9"
+  },
+  {
+    "asset": "Assets/Resources/Models/Character/Fishing.fbx",
+    "source": "Models/Character/Anims/GO974.fbx",
+    "sha256": "f736238b48a44e11b7f893a0ac5e48eb97af1dc5f6e434da39141765d1ada243"
+  },
+  {
+    "asset": "Assets/Resources/Models/Character/Swim.fbx",
+    "source": "Models/Character/Anims/wpdOO.fbx",
+    "sha256": "40a8e3a6093a75e81ab5845a97a800dc7d8d5b444356b10f9d1d6fae4e48a926"
+  },
+  {
+    "asset": "Assets/Resources/Models/Character/Death.fbx",
+    "source": "Models/Character/Anims/G08Dm.fbx",
+    "sha256": "fe7eadc2b910a684c0787a5a3b7e3ba4738356d612603b8522ac5c9c96aa9a43"
+  },
+  {
+    "asset": "Assets/Resources/Models/Character/Take.fbx",
+    "source": "Models/Character/Anims/zy7a1.fbx",
+    "sha256": "b6ae132f96ccfda9aefa98a1efa2d050a6642a65f2bfe190646fb8eff7439de9"
+  },
+  {
+    "asset": "Assets/Resources/Models/Character/Crafting.fbx",
+    "source": "Models/Character/Anims/fF23u.fbx",
+    "sha256": "abb52ec309771b61ff5d307dbeb1ee4c263f7af194597a24af51f473c1e46de6"
+  },
+  {
+    "asset": "Assets/Resources/Models/Character/BowAim.fbx",
+    "source": "Models/Character/Anims/vWyRZ.fbx",
+    "sha256": "ef576e7f97bac61470ee35745c50672116028aa2aa552a78ee83f2c74c46c572"
+  },
+  {
+    "asset": "Assets/Resources/Models/Animals/Rabbit.fbx",
+    "source": "Models/Animals/574nq.fbx",
+    "sha256": "2bd5fd6d50b72de29024b692bcc70257f26ef0eca5408c8c66266be16661f25e"
+  },
+  {
+    "asset": "Assets/Resources/Models/Animals/Butterfly.fbx",
+    "source": "Models/Animals/gpHxV.fbx",
+    "sha256": "5f013c20317aab381f19816f3d34c5ede7724d5ce62b1da630f4d5c88d2349d9"
+  },
+  {
+    "asset": "Assets/Resources/Models/Animals/Beehive.fbx",
+    "source": "Models/Animals/1NSvt.fbx",
+    "sha256": "757afb2fb5ac80c807aeaac9465837781d34f0304e2e16c13ea3ba6857d1c30c"
+  },
+  {
+    "asset": "Assets/Resources/Models/Animals/Deer.fbx",
+    "source": "Models/Animals/dy1JN.fbx",
+    "sha256": "2d1c2540b102d221b1ff573a6b9a9f98eede29b53b237ca7db7b54d7bc2523b1"
+  },
+  {
+    "asset": "Assets/Resources/Models/Animals/Bison.fbx",
+    "source": "Models/Animals/UGmLb.fbx",
+    "sha256": "95aca5f3e54e67b58e830001d70b8bf091761d2735fa3cb25c1a8c3fc68f9b04"
+  },
+  {
+    "asset": "Assets/Resources/Models/Animals/Horse.fbx",
+    "source": "Models/Animals/PrX6m.fbx",
+    "sha256": "63df28801ec470cc08687b9ccf089e863de3012f5d593a4752b17d0055068eb0"
+  },
+  {
+    "asset": "Assets/Resources/Models/Animals/Bear.fbx",
+    "source": "Models/Animals/IrtjO.fbx",
+    "sha256": "d44b1d074586bc0781011137f1519649a87ac920e99be72a9cb81e33dae7efb4"
+  },
+  {
+    "asset": "Assets/Resources/Models/Animals/Boar.fbx",
+    "source": "Models/Animals/68zuG.fbx",
+    "sha256": "55da01c871f969d0fe7148e4e6a2dfc2e46446d7ab58af8826fd28cac8b8b3c7"
+  },
+  {
+    "asset": "Assets/Resources/Models/Animals/Wolf.fbx",
+    "source": "Models/Animals/1jURN.fbx",
+    "sha256": "98abead9266b3372f90d6000d62757c267a4261c958696c509285823d3817e1c"
+  },
+  {
+    "asset": "Assets/Resources/Models/Environment/Pine.fbx",
+    "source": "Models/Environment/yNqD8.fbx",
+    "sha256": "1c6e443547a327e98403029f5019d12e8ca7ebbfb613eba55db6cb913ef4e96b"
+  },
+  {
+    "asset": "Assets/Resources/Models/Environment/Oak.fbx",
+    "source": "Models/Environment/Apq2N.fbx",
+    "sha256": "75bbb57a732e4b1b9168d51a2c23ed1f11f62833cf517d11f6ef9a596566db01"
+  },
+  {
+    "asset": "Assets/Resources/Models/Environment/Birch.fbx",
+    "source": "Models/Environment/eJBzz.fbx",
+    "sha256": "2bf79bdc9857bf0cdef10cd616fe5a6c33ca7327524d90472b2f5a1b770e95dc"
+  },
+  {
+    "asset": "Assets/Resources/Models/Environment/Palm.fbx",
+    "source": "Models/Environment/gAPxE.fbx",
+    "sha256": "15ceda38a8983d5f463363d8f79e62cc13c3814986174ba42338d248fe500036"
+  },
+  {
+    "asset": "Assets/Resources/Models/Environment/Bush.fbx",
+    "source": "Models/Environment/KHbMr.fbx",
+    "sha256": "bf903377212a80e2f2a7b49fdc24e322ddff0b4361769b2e599d6c85eab08d2f"
+  },
+  {
+    "asset": "Assets/Resources/Models/Environment/Flower.fbx",
+    "source": "Models/Environment/5w5im.fbx",
+    "sha256": "d79ba4bbd3807089f8ddf2d3076a8ff315af79b5a6d2f101831e0a2336b84859"
+  },
+  {
+    "asset": "Assets/Resources/Models/Environment/Grass.fbx",
+    "source": "Models/Environment/nfDYQ.fbx",
+    "sha256": "e5fc1ee0718e64f37ed6343b74651a689869021be4b20d8264e4393482b6a195"
+  },
+  {
+    "asset": "Assets/Resources/Models/Environment/Fern.fbx",
+    "source": "Models/Environment/1q1Ut.fbx",
+    "sha256": "166827f3e9cb686fe5b60f70405e3aac408e28289ee5fba9b0108dbcc8eb6f6e"
+  },
+  {
+    "asset": "Assets/Resources/Models/Environment/Stone.fbx",
+    "source": "Models/Environment/EfMMS.fbx",
+    "sha256": "8235da1dd5ea0b6bd444248451d85bb1c45f68b1b85e0cc0e3200ae12dd855f9"
+  },
+  {
+    "asset": "Assets/Resources/Models/Environment/MossStone.fbx",
+    "source": "Models/Environment/jra0I.fbx",
+    "sha256": "b282880e6a2e87d004351c21e8f78fc39e0faa394e9327c2a3c4b6c145c147a1"
+  },
+  {
+    "asset": "Assets/Resources/Models/Environment/Boulder.fbx",
+    "source": "Models/Environment/Yx4vh.fbx",
+    "sha256": "d8996b10d2f19a45292343da1bbe407dc22e6c7de05909ea2f8b1be1ca15589e"
+  },
+  {
+    "asset": "Assets/Resources/Models/Environment/Rock.fbx",
+    "source": "Models/Environment/yPq8H.fbx",
+    "sha256": "3e01589c4bb312e75cfb483c9180266493dc36aaacf01465826dc0f2433fadd4"
+  },
+  {
+    "asset": "Assets/Resources/Models/Environment/Pond.fbx",
+    "source": "Models/Environment/urgtO.fbx",
+    "sha256": "1e03f94598ab9e9bad6209a872f7698185dc54630dbb81a111296c9218de91c2"
+  },
+  {
+    "asset": "Assets/Resources/Models/Environment/Lily.fbx",
+    "source": "Models/Environment/fWX0Q.fbx",
+    "sha256": "709212be23ac669984f4ae7598bff7113424ee4de6b46d0712fe55987cc492c9"
+  },
+  {
+    "asset": "Assets/Resources/Models/Environment/Rice.fbx",
+    "source": "Models/Environment/XTuZI.fbx",
+    "sha256": "62efb0bd0679424290156e77a07b1a00bf74874c2d495acbe82d470b636b2379"
+  },
+  {
+    "asset": "Assets/Resources/Models/Material/Wood.fbx",
+    "source": "Models/Material/2WzCN.fbx",
+    "sha256": "fa4c1f2635353073f8d46f2f4f8f094f8c8a4b1d9112855e02e03044cd8f85ca"
+  },
+  {
+    "asset": "Assets/Resources/Models/Material/Metal.fbx",
+    "source": "Models/Material/hHkSn.fbx",
+    "sha256": "45794ceca7bcf207a169acb9c57e3ebc55859a413bd4a6283ec35547d93c2147"
+  },
+  {
+    "asset": "Assets/Resources/Models/Material/Gold.fbx",
+    "source": "Models/Material/11nDw.fbx",
+    "sha256": "528a3f3642433b3a7caf17148bee4cf5bb49cf066d3cb50082f1701d18e0c5c2"
+  },
+  {
+    "asset": "Assets/Resources/Models/Material/Rope.fbx",
+    "source": "Models/Material/HzCx8.fbx",
+    "sha256": "dcb277bf9124ae4f4cad81c26af1c7cb1a715e8f22c55aa15f04634f83ec63de"
+  },
+  {
+    "asset": "Assets/Resources/Models/Material/Herbs.fbx",
+    "source": "Models/Material/Kttg1.fbx",
+    "sha256": "964efbe70d857292fbcf8c5f7dbf75cf4546cbd3549db3ffe53523dc53b365c7"
+  },
+  {
+    "asset": "Assets/Resources/Models/Material/Skin.fbx",
+    "source": "Models/Material/wrAcd.fbx",
+    "sha256": "019171fbde355e03fd4430260d6be00d1ba1116eaffbddaed2a514832c787765"
+  },
+  {
+    "asset": "Assets/Resources/Models/Food/Bread.fbx",
+    "source": "Models/Food/6rtF7.fbx",
+    "sha256": "656c9b948152f4031f13c2f90da17a7c26c1bd6015107fe55893994e8b8ca9c1"
+  },
+  {
+    "asset": "Assets/Resources/Models/Food/Corn.fbx",
+    "source": "Models/Food/6nj56.fbx",
+    "sha256": "1878f8944859ca110473fb6b9f4e032d1ba31846309c483f3fa221f21bf62479"
+  },
+  {
+    "asset": "Assets/Resources/Models/Food/Carrot.fbx",
+    "source": "Models/Food/kDg9Q.fbx",
+    "sha256": "2c16c9a1c5a09a776857be4df5ec08aa7f596b4c2156ea2fa8cdb32a38dc69a3"
+  },
+  {
+    "asset": "Assets/Resources/Models/Food/Wheat.fbx",
+    "source": "Models/Food/jwLU5.fbx",
+    "sha256": "a12b7acfb526301cbc4e9e72b092cc5c38b4152f44bbad8b72816d6db1dacbba"
+  },
+  {
+    "asset": "Assets/Resources/Models/Food/Potato.fbx",
+    "source": "Models/Food/2EwSX.fbx",
+    "sha256": "37d70f3b9b0a2c709c8dcd78e91823abfe0e7f6bd2b48b2bec63e3b869a2c17e"
+  },
+  {
+    "asset": "Assets/Resources/Models/Food/Tomato.fbx",
+    "source": "Models/Food/xPdLb.fbx",
+    "sha256": "099b654b878a4dd672c0986a19ec9ceff5d498ff40318ad3ddfd17370b465fd7"
+  },
+  {
+    "asset": "Assets/Resources/Models/Food/Coconut.fbx",
+    "source": "Models/Food/ITWKb.fbx",
+    "sha256": "29c22f71a520c66d1142e2e9518e981bb289c15b84021c9def05f22c9d097d24"
+  },
+  {
+    "asset": "Assets/Resources/Models/Food/Honey.fbx",
+    "source": "Models/Food/YZRkv.fbx",
+    "sha256": "37a0e41aa8513aca62ac44d77866cca06567029c44a41d03db914ceeb5f3f958"
+  },
+  {
+    "asset": "Assets/Resources/Models/Food/Skewer.fbx",
+    "source": "Models/Food/ScZXr.fbx",
+    "sha256": "8df848223fc7b8f6ab4087232c9cbe16773784a905fa1b711a43a5141275b52c"
+  },
+  {
+    "asset": "Assets/Resources/Models/Food/Meat.fbx",
+    "source": "Models/Food/Snd8c.fbx",
+    "sha256": "c53aa67ba2674633ad0cdfeae13dccaccede8a327b4dc432532fdefae7f1ddf7"
+  },
+  {
+    "asset": "Assets/Resources/Models/Food/Soup.fbx",
+    "source": "Models/Food/ouNgH.fbx",
+    "sha256": "9fd1b3dce6b7ffaafdd5511d585161cfecf85a960c60af3d49d230f6847d15c0"
+  },
+  {
+    "asset": "Assets/Resources/Models/Food/Popcorn.fbx",
+    "source": "Models/Food/17gJA.fbx",
+    "sha256": "fca8b438107d8e8342e1121081ffb1b2281d9edab9bd97cddc342bf2de7a5b5c"
+  },
+  {
+    "asset": "Assets/Resources/Models/Food/BeefTaco.fbx",
+    "source": "Models/Food/QuR56.fbx",
+    "sha256": "16a7965a7ebaf92c90d56cb097304157becea0e8fdcd482e7273f6ecb26afd44"
+  },
+  {
+    "asset": "Assets/Resources/Models/Food/Nachos.fbx",
+    "source": "Models/Food/gA4Cd.fbx",
+    "sha256": "1250fa51e3001a1eb4627ba6e9efec99e5278bc2da7bae92ad61330323b62226"
+  },
+  {
+    "asset": "Assets/Resources/Models/Food/Pokebowl.fbx",
+    "source": "Models/Food/dDEQf.fbx",
+    "sha256": "c9dd6fc72d0b934c4a7b3233c58e10c3610d0590ce1e52680423fc8b3bc1a3a2"
+  },
+  {
+    "asset": "Assets/Resources/Models/Food/FishAndChips.fbx",
+    "source": "Models/Food/DHMXA.fbx",
+    "sha256": "d68f4e6d6a5b7c60f89c5895c4e0db26945cad8c69bc41fd91110ddb8f288640"
+  },
+  {
+    "asset": "Assets/Resources/Models/Food/HealingMixture.fbx",
+    "source": "Models/Food/00wz0.fbx",
+    "sha256": "1ecfc5f05a0b1c46c9aef1a51459d212369f85dfe4155146b59bb5d55674bf99"
+  },
+  {
+    "asset": "Assets/Resources/Models/Tools/Axe.fbx",
+    "source": "Models/Tools/Tgpmb.fbx",
+    "sha256": "a64b9b9fd8e163eb46d87f08a525a69bbd582b6b07162ed3b74ad10735c4e745"
+  },
+  {
+    "asset": "Assets/Resources/Models/Tools/Pickaxe.fbx",
+    "source": "Models/Tools/0Gtrz.fbx",
+    "sha256": "d06ef397c998a625b049f3d3f8e65d85c58220a70ddbb817cab185ab04766487"
+  },
+  {
+    "asset": "Assets/Resources/Models/Tools/Rod.fbx",
+    "source": "Models/Tools/8plmr.fbx",
+    "sha256": "a9725e68eb7b65ff8dcc61840cdbeb9a3420975421f30ed7672fa8e0a1142ce5"
+  },
+  {
+    "asset": "Assets/Resources/Models/Tools/Torch.fbx",
+    "source": "Models/Tools/2dwVH.fbx",
+    "sha256": "06226ef7a95c92935a8f2d2638684749a529dd5d556ecbe8b5f9f90144768bd2"
+  },
+  {
+    "asset": "Assets/Resources/Models/Tools/Jug.fbx",
+    "source": "Models/Tools/krltG.fbx",
+    "sha256": "5f9881bbd8796b1169b50b8bdef210971bdbc3e4313f3ca9a2c6ac8ae18eb37d"
+  },
+  {
+    "asset": "Assets/Resources/Models/Tools/Water.fbx",
+    "source": "Models/Tools/EgWFl.fbx",
+    "sha256": "6e07f0b91693659ca28c62fc2368d6f4dadb22326b3728d72fb612bfb8a1e53d"
+  },
+  {
+    "asset": "Assets/Resources/Models/Tools/Compass.fbx",
+    "source": "Models/Tools/euyrv.fbx",
+    "sha256": "c2c0dafdd59a1235c1dbdc0db8f76b4373ec15fa1f223e86e459bcec14a6b7bf"
+  },
+  {
+    "asset": "Assets/Resources/Models/Tools/WateringCan.fbx",
+    "source": "Models/Tools/9h8D3.fbx",
+    "sha256": "cbfa5ab8a79cf723c8aac370689816d1eb42c8024837341c21a2f9c02285540e"
+  },
+  {
+    "asset": "Assets/Resources/Models/Tools/Trap.fbx",
+    "source": "Models/Tools/x8xHC.fbx",
+    "sha256": "4880c7de819d09be5ab74aadcefb98a9e5eb5faa448c41b3100731128a7642bb"
+  },
+  {
+    "asset": "Assets/Resources/Models/Tools/Shovel.fbx",
+    "source": "Models/Tools/Ve0eg.fbx",
+    "sha256": "1a86d4760a6cd31c0428beacb9e1c336effd03543fbf18fc6274257ab5a51215"
+  },
+  {
+    "asset": "Assets/Resources/Models/Weapons/Bow.fbx",
+    "source": "Models/Weapons/hZV8H.fbx",
+    "sha256": "cd710e99a45e455ee1986500046bbb7d913167dc40a514b7e2aa6e9da2efb3b3"
+  },
+  {
+    "asset": "Assets/Resources/Models/Weapons/Spear.fbx",
+    "source": "Models/Weapons/1mHaP.fbx",
+    "sha256": "7d3d22dafa589131fc583f0230c086f5ebddf2a90b421ac0ef2aa868557e823d"
+  },
+  {
+    "asset": "Assets/Resources/Models/Weapons/Arrow.fbx",
+    "source": "Models/Weapons/Qhab1.fbx",
+    "sha256": "444a8c173f4eafa8d0badf042df998a2791d4c127bb4e9c93c4b02cf215c8bcd"
+  },
+  {
+    "asset": "Assets/Resources/Models/Weapons/Club.fbx",
+    "source": "Models/Weapons/cm9OI.fbx",
+    "sha256": "18506eaf02ffa03a97cbfc0f978848789f1b3cc33e88ca46e682046eed2e0c3e"
+  },
+  {
+    "asset": "Assets/Resources/Models/Weapons/Sling.fbx",
+    "source": "Models/Weapons/1hP9K.fbx",
+    "sha256": "3ec7aee80588971a2941e3ba6f9a380b6b7e08d75c67240f2f7e3ca09db3de05"
+  },
+  {
+    "asset": "Assets/Resources/Models/Wearable/Hat.fbx",
+    "source": "Models/Wearable/hObvx.fbx",
+    "sha256": "5cdcfd33eabdc9cbb5ca63f56fae0ee8fe4164a24181c6545cfdd41249397c9f"
+  },
+  {
+    "asset": "Assets/Resources/Models/Wearable/Boots.fbx",
+    "source": "Models/Wearable/bY2C1.fbx",
+    "sha256": "f9996997466f9913911dbcd4e83fbccb4d1c57cb8eec8ac1ceb6f49089ad358a"
+  },
+  {
+    "asset": "Assets/Resources/Models/Wearable/WinterBoots.fbx",
+    "source": "Models/Wearable/HSsHG.fbx",
+    "sha256": "b505086a44b43a567ca00661ee2578e690a23c6461f4667477860701b83b4a6f"
+  },
+  {
+    "asset": "Assets/Resources/Models/Wearable/WoodHelmet.fbx",
+    "source": "Models/Wearable/3Bebp.fbx",
+    "sha256": "04f1de0df871c47a606d2585148378d804774312b428e72ca2b009cf819fc4fb"
+  },
+  {
+    "asset": "Assets/Resources/Models/Wearable/WoodArmor.fbx",
+    "source": "Models/Wearable/kiO1t.fbx",
+    "sha256": "641587931d33d951c60b991bc4e8d086d025f232012002bab182fc3bc407906a"
+  },
+  {
+    "asset": "Assets/Resources/Models/Wearable/Backpack.fbx",
+    "source": "Models/Wearable/LdSAL.fbx",
+    "sha256": "03035e0ec1f3f240a734920a4bcc01f858822ffb08c89a1b87955b2aa8251cd9"
+  },
+  {
+    "asset": "Assets/Resources/Models/Constructions/Shelter.fbx",
+    "source": "Models/Constructions/A3uxb.fbx",
+    "sha256": "ea3ab896256aadc9271d4e71deb64533f7cda85b7f584688e3d06d8c4b9c4a6e"
+  },
+  {
+    "asset": "Assets/Resources/Models/Constructions/Hut.fbx",
+    "source": "Models/Constructions/HLLoa.fbx",
+    "sha256": "75a0a2c667f8a945346ff22d016d4b9cc2ea3b8986f372e395c09c050a9cc1b7"
+  },
+  {
+    "asset": "Assets/Resources/Models/Constructions/WoodDeck.fbx",
+    "source": "Models/Constructions/HgLqO.fbx",
+    "sha256": "1f4850f71def3ea4521dad2476c8a0b867e150a778bbfe972d2f3c73e1ce69a8"
+  },
+  {
+    "asset": "Assets/Resources/Models/Constructions/Tower.fbx",
+    "source": "Models/Constructions/bEt2s.fbx",
+    "sha256": "730bb88347f8d7c288937c7d173f8eb402a99367821c117532a286ee296f49fb"
+  },
+  {
+    "asset": "Assets/Resources/Models/Constructions/Station.fbx",
+    "source": "Models/Constructions/20zc1.fbx",
+    "sha256": "edba1765f2230331e2667c188812025a04bd09915c675856e36f5a03fb6b145c"
+  },
+  {
+    "asset": "Assets/Resources/Models/Constructions/WoodWall.fbx",
+    "source": "Models/Constructions/k6M0x.fbx",
+    "sha256": "c562e02b2e5ccf1b479b312425cd49587cf859d5bab2ba4268777b68f9539e08"
+  },
+  {
+    "asset": "Assets/Resources/Models/Constructions/StoneWall.fbx",
+    "source": "Models/Constructions/HipE3.fbx",
+    "sha256": "a02244e522ac9cd60c0b5200e8660fda78a9bf487fa3a646dcda588a4bd99a0a"
+  },
+  {
+    "asset": "Assets/Resources/Models/Constructions/Wall.fbx",
+    "source": "Models/Constructions/7PUcY.fbx",
+    "sha256": "a7859c57fb39babe2d8669f3564696d123fe9764b6f900467a15178189aad184"
+  },
+  {
+    "asset": "Assets/Resources/Models/Constructions/Roof.fbx",
+    "source": "Models/Constructions/9l9rG.fbx",
+    "sha256": "470dd22efc7414033989033a118279888dad483e3af2580cada140267123f2a1"
+  },
+  {
+    "asset": "Assets/Resources/Models/Constructions/Stairs.fbx",
+    "source": "Models/Constructions/HeyvF.fbx",
+    "sha256": "dfc8b54752656231ea56d2d5ef696d38fc8ff89af6f5563f236c8448ef21534f"
+  },
+  {
+    "asset": "Assets/Resources/Models/Constructions/Firepit.fbx",
+    "source": "Models/Constructions/jF0Ml.fbx",
+    "sha256": "0b9dd308e87d5ed5bdcbddbaafc740ff3200c78acce5cf2e1015b738b875f281"
+  },
+  {
+    "asset": "Assets/Resources/Models/Constructions/Candle.fbx",
+    "source": "Models/Constructions/UY4xW.fbx",
+    "sha256": "e0e2270a228364dd8d60f3ceb6e6f7677d76030c53943c5398164f71f7c15fa5"
+  },
+  {
+    "asset": "Assets/Resources/Models/Constructions/WoodChest.fbx",
+    "source": "Models/Constructions/OJqjg.fbx",
+    "sha256": "4ee0b3d2d9b49789932432bb3d29443c247d829981d6115a6149e4072aa1e0db"
+  },
+  {
+    "asset": "Assets/Resources/Models/Constructions/StoneChest.fbx",
+    "source": "Models/Constructions/RgjOG.fbx",
+    "sha256": "aadb2294d409eadfa8da3b72f0781f4c4753025e488ea0909c3b05c8020eb7d6"
+  },
+  {
+    "asset": "Assets/Resources/Models/Constructions/Statue.fbx",
+    "source": "Models/Constructions/jO30A.fbx",
+    "sha256": "bd89fa2786ac3f3c998702bfa399f2b36d628423cfb1c609e471fc7ca533aa50"
+  },
+  {
+    "asset": "Assets/Resources/Models/Constructions/Flag.fbx",
+    "source": "Models/Constructions/FiwkN.fbx",
+    "sha256": "c07784ff545f6b468daedd535267fbff2648f4b6eb62c2017ab33e553d810836"
+  },
+  {
+    "asset": "Assets/Resources/Models/Constructions/Lure.fbx",
+    "source": "Models/Constructions/SX7Xb.fbx",
+    "sha256": "3fac5132985e42dd949f6b83fc74ff9ebfba86b272f2974a096392dadb5f0adb"
+  },
+  {
+    "asset": "Assets/Resources/Models/Constructions/Furnace.fbx",
+    "source": "Models/Constructions/MmhY9.fbx",
+    "sha256": "23ba53bf62099a400cdd0f54658886d8164e5d1f5d28deb01006a73d1ac16d34"
+  },
+  {
+    "asset": "Assets/Resources/Models/Constructions/Workshop.fbx",
+    "source": "Models/Constructions/tMXJN.fbx",
+    "sha256": "359fae54cc699d7d0cf1bed63e854f39b5ecedcb8e9f5a05726e26150499ce99"
+  },
+  {
+    "asset": "Assets/Resources/Models/Constructions/Cabin.fbx",
+    "source": "Models/Constructions/M2njJ.fbx",
+    "sha256": "5a260a5f599e13e389c0e701703933e3e10112bef6f45346ffac0d86cf0790a8"
+  },
+  {
+    "asset": "Assets/Resources/Models/Weapons/Hammer.fbx",
+    "source": "Models/Tools/YTMd2.fbx",
+    "sha256": "47d01c30ad250e7dec87fcf2bc4fa36c3914acf725b63593a71089dd2ccdc29d"
+  },
+  {
+    "asset": "Assets/Resources/Models/Wearable/WinterHat.fbx",
+    "source": "Models/Wearable/yx4ai.fbx",
+    "sha256": "0aa680d48852063cd20ac2adac8ca010ceb3fea0a1267fa7973a800452936563"
+  }
+]

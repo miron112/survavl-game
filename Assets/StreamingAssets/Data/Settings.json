@@ -1,0 +1,31 @@
+{
+  "language": "ru",
+  "width": 1920,
+  "effects": 75,
+  "music": 35,
+  "sensitivity": 100,
+  "keys": [
+    "W",
+    "S",
+    "A",
+    "D",
+    "Q",
+    "E",
+    "C",
+    "R",
+    "T"
+  ],
+  "points": 16,
+  "size": 80,
+  "biomes": 4,
+  "attempts": 16,
+  "steps": true,
+  "health": 100,
+  "hunger": 100,
+  "thirst": 100,
+  "foodLoss": 2,
+  "waterLoss": 3,
+  "foodRate": 10,
+  "waterRate": 15,
+  "daySeconds": 120
+}
