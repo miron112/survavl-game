@@ -4,13 +4,15 @@
 
 ## Для занятия
 
-**[Скачать комплект для студентов (12,3 МБ)](https://github.com/miron112/survavl-game/raw/refs/heads/main/Docs/Forest-Class.zip)**
+**[Открыть практикум в браузере](https://miron112.github.io/survavl-game/)**
 
-1. Распакуйте комплект и откройте Practicum.html в браузере.
-2. Создайте пустую папку ForestLab и распакуйте в неё ForestStarter.zip.
-3. Откройте ForestLab через Unity Hub. В заготовке уже есть ресурсы и настройки. Сцену и скрипты вы создадите по инструкции.
+1. На странице нажмите «Скачать стартовый проект» или скачайте [ForestStarter.zip](https://miron112.github.io/survavl-game/ForestStarter.zip) по прямой ссылке.
+2. Распакуйте архив в пустую папку ForestLab. Откройте её в Unity Hub через Projects → Add → Add project from disk.
+3. Следуйте инструкции. Ресурсы уже лежат в проекте. Сцену и скрипты вы добавите сами.
 
-В [новой методичке](Docs/Practicum.html) 17 разделов и 16 контрольных точек. Каждый скрипт можно скачать отдельно. В папке exercises внутри комплекта лежат четыре задания с решениями.
+В практикуме 17 разделов и 16 контрольных точек. В поиске можно ввести название раздела или файла, например BowString.cs. Отметки сохраняются в браузере на этом устройстве.
+
+[Скачать комплект для занятий без интернета](https://github.com/miron112/survavl-game/raw/refs/heads/main/Docs/Forest-Class.zip). Внутри лежат Practicum.html, ForestStarter.zip и четыре задания с решениями в папке exercises. Установите Unity и пакеты заранее.
 
 [Первая версия методички](Docs/Forest.html) · [Таблица имён ресурсов приложения 5](Docs/Sources.json)
 
